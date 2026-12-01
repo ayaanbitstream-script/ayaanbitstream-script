@@ -7,7 +7,7 @@
 ### Building with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,bun,nodejs,express,mongodb,mysql,postgresql,tailwind,git,github,vscode,bootstrap,html,css&perline=8&theme=dark" alt="Skill Icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,ts,js,react,bun,nodejs,express,mongodb,mysql,postgresql,tailwind,git,github,vscode&perline=8&theme=dark" alt="Skill Icons" />
 </p>
 
 <p align="center">
